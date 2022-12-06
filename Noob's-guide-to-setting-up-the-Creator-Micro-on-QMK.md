@@ -10,9 +10,12 @@
 
 **[QMK Setup](https://docs.qmk.fm/#/newbs_getting_started)**
 1. Install [[Homebrew Setup](https://brew.sh.)]
-2. Open terminal (I use ITerm), and Install the QMK CLI by running: `brew install qmk/qmk/qmk` (In most situations you will want to answer `y` to all of the prompts.)
-3. After installing QMK, launch terminal and write: `qmk setup`
-4. 
+2. Install QMK CLI: add this to terminal `brew install qmk/qmk/qmk` 
+ (In most situations you will want to answer `y` to all of the prompts.)
+3. Setup QMK: After installing QMK, launch terminal and write: `qmk setup`
+4. build a firmware for your keyboard: qmk compile -kb <keyboard> -km default
+Ex. For me, it's  `qmk compile -kb /Users/[name of root folder]/qmk_firmware/keyboards/work_louder/micro -km default`
+
 
 Instructions can be found here: 
 
