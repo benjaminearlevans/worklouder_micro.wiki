@@ -14,8 +14,9 @@ All instructions are right to left
 * Button 2: Nudge Right: `Right` (selected from "basic" pane)
 
 **Right Rotary:**
-** Clockwise (Redo):`MACRO06`
-** CounterClockwise (Redo):`MACRO07`
+
+* Clockwise (Redo):`MACRO06`
+* CounterClockwise (Redo):`MACRO07`
 
 ## Second Row
 * Button 1 ():``
