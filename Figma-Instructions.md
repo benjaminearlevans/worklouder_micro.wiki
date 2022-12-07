@@ -5,9 +5,9 @@ All instructions are right to left
 ## First Row
 
 **Left Rotary:**
-* Clockwise (Zoom In):`MACRO04`
+* Clockwise (Zoom In): `MACRO04`
 * CounterClockwise (Zoom Out): `MACRO05`
-* Press (100% view):`MACRO05`
+* Press (100% view): `MACRO05`
 
 **Button 1:** 
 * Nudge Left: `Left` (selected from "basic" pane)
@@ -26,7 +26,7 @@ All instructions are right to left
 * Button 3 ():``
 * Button 1 ():``
 
-## third Row
+## Third Row
 * Button 1 ():``
 * Button 2 ():``
 * Button 3 ():``
