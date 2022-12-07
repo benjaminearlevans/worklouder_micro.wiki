@@ -5,6 +5,7 @@ All instructions are right to left
 ## First Row
 
 **Left Rotary:**
+
 ** Clockwise (Zoom In):`MACRO04`
 ** CounterClockwise (Zoom Out): `MACRO05`
 ** Press (100% view):`MACRO05`
