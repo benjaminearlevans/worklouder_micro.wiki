@@ -11,6 +11,7 @@ All instructions are right to left
 
 **Button 1:** 
 * Nudge Left: `Left` (selected from "basic" pane)
+
 **Button 2:**
 * Nudge Right: `Right` (selected from "basic" pane)
 
