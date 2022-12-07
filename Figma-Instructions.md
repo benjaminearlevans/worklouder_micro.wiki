@@ -6,9 +6,9 @@ All instructions are right to left
 
 **Left Rotary:**
 
-** Clockwise (Zoom In):`MACRO04`
-** CounterClockwise (Zoom Out): `MACRO05`
-** Press (100% view):`MACRO05`
+* Clockwise (Zoom In):`MACRO04`
+* CounterClockwise (Zoom Out): `MACRO05`
+* Press (100% view):`MACRO05`
 
 * Button 1: Nudge Left: `Left` (selected from "basic" pane)
 * Button 2: Nudge Right: `Right` (selected from "basic" pane)
